@@ -1,0 +1,1801 @@
+Date,Product Name,Category,Supplier,Units Sold,Unit Price,Cost Price,Current Stock,Region
+2025-01-01,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,139,North
+2025-01-01,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,89,East
+2025-01-01,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,105,West
+2025-01-01,"LED TV 50""",Electronics,VisionTech Co,14,700,500,33,South
+2025-01-01,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,150,North
+2025-01-01,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,182,East
+2025-01-01,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,149,South
+2025-01-01,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,78,North
+2025-01-01,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,154,East
+2025-01-01,Bookshelf,Furniture,WoodWorks Ltd,13,200,140,109,North
+2025-01-02,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,168,East
+2025-01-02,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,75,South
+2025-01-02,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,106,South
+2025-01-02,"LED TV 50""",Electronics,VisionTech Co,11,700,500,29,East
+2025-01-02,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,165,East
+2025-01-02,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,49,East
+2025-01-02,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,54,South
+2025-01-02,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,77,East
+2025-01-02,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,128,South
+2025-01-02,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,189,East
+2025-01-03,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,159,South
+2025-01-03,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,55,East
+2025-01-03,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,163,West
+2025-01-03,"LED TV 50""",Electronics,VisionTech Co,17,700,500,152,North
+2025-01-03,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,72,West
+2025-01-03,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,89,West
+2025-01-03,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,123,West
+2025-01-03,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,192,East
+2025-01-03,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,44,North
+2025-01-03,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,151,East
+2025-01-04,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,33,North
+2025-01-04,Smartphone Z,Electronics,GadgetWorld Inc,11,500,350,123,North
+2025-01-04,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,38,North
+2025-01-04,"LED TV 50""",Electronics,VisionTech Co,0,700,500,117,South
+2025-01-04,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,42,South
+2025-01-04,Microwave Oven,Home Appliances,CookMaster Inc,7,150,100,187,East
+2025-01-04,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,156,South
+2025-01-04,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,129,West
+2025-01-04,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,118,North
+2025-01-04,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,53,North
+2025-01-05,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,83,East
+2025-01-05,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,93,West
+2025-01-05,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,37,West
+2025-01-05,"LED TV 50""",Electronics,VisionTech Co,15,700,500,49,North
+2025-01-05,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,174,South
+2025-01-05,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,139,North
+2025-01-05,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,172,East
+2025-01-05,Bluetooth Speaker,Electronics,SoundMax Ltd,15,90,50,81,South
+2025-01-05,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,95,East
+2025-01-05,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,82,South
+2025-01-06,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,46,North
+2025-01-06,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,135,South
+2025-01-06,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,135,North
+2025-01-06,"LED TV 50""",Electronics,VisionTech Co,6,700,500,101,South
+2025-01-06,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,50,North
+2025-01-06,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,84,South
+2025-01-06,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,28,North
+2025-01-06,Bluetooth Speaker,Electronics,SoundMax Ltd,16,90,50,34,South
+2025-01-06,Refrigerator,Home Appliances,CoolTech Ltd,8,900,700,191,East
+2025-01-06,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,69,East
+2025-01-07,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,43,South
+2025-01-07,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,192,South
+2025-01-07,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,111,West
+2025-01-07,"LED TV 50""",Electronics,VisionTech Co,13,700,500,50,East
+2025-01-07,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,97,East
+2025-01-07,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,153,East
+2025-01-07,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,158,East
+2025-01-07,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,24,East
+2025-01-07,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,153,East
+2025-01-07,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,73,South
+2025-01-08,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,128,South
+2025-01-08,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,43,South
+2025-01-08,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,141,North
+2025-01-08,"LED TV 50""",Electronics,VisionTech Co,4,700,500,21,South
+2025-01-08,Washing Machine,Home Appliances,HomeCare Ltd,10,450,320,138,West
+2025-01-08,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,178,South
+2025-01-08,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,72,East
+2025-01-08,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,37,West
+2025-01-08,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,31,South
+2025-01-08,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,200,East
+2025-01-09,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,48,South
+2025-01-09,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,78,East
+2025-01-09,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,142,North
+2025-01-09,"LED TV 50""",Electronics,VisionTech Co,20,700,500,148,East
+2025-01-09,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,121,East
+2025-01-09,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,78,East
+2025-01-09,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,120,South
+2025-01-09,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,43,West
+2025-01-09,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,124,West
+2025-01-09,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,27,North
+2025-01-10,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,39,North
+2025-01-10,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,145,South
+2025-01-10,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,160,North
+2025-01-10,"LED TV 50""",Electronics,VisionTech Co,14,700,500,200,West
+2025-01-10,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,32,North
+2025-01-10,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,46,North
+2025-01-10,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,112,West
+2025-01-10,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,49,East
+2025-01-10,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,183,West
+2025-01-10,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,85,East
+2025-01-11,Laptop Model X,Electronics,TechSuppliers Ltd,6,800,600,118,West
+2025-01-11,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,142,East
+2025-01-11,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,118,South
+2025-01-11,"LED TV 50""",Electronics,VisionTech Co,0,700,500,158,West
+2025-01-11,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,37,North
+2025-01-11,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,117,West
+2025-01-11,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,102,East
+2025-01-11,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,80,South
+2025-01-11,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,181,East
+2025-01-11,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,200,West
+2025-01-12,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,136,South
+2025-01-12,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,180,South
+2025-01-12,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,34,West
+2025-01-12,"LED TV 50""",Electronics,VisionTech Co,9,700,500,98,West
+2025-01-12,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,153,East
+2025-01-12,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,195,East
+2025-01-12,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,174,West
+2025-01-12,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,21,North
+2025-01-12,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,98,West
+2025-01-12,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,127,East
+2025-01-13,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,117,North
+2025-01-13,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,78,East
+2025-01-13,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,192,North
+2025-01-13,"LED TV 50""",Electronics,VisionTech Co,17,700,500,88,North
+2025-01-13,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,113,North
+2025-01-13,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,118,South
+2025-01-13,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,82,South
+2025-01-13,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,116,South
+2025-01-13,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,44,North
+2025-01-13,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,105,South
+2025-01-14,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,192,North
+2025-01-14,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,148,East
+2025-01-14,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,77,West
+2025-01-14,"LED TV 50""",Electronics,VisionTech Co,10,700,500,33,East
+2025-01-14,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,192,South
+2025-01-14,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,116,West
+2025-01-14,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,101,West
+2025-01-14,Bluetooth Speaker,Electronics,SoundMax Ltd,2,90,50,41,North
+2025-01-14,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,196,East
+2025-01-14,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,195,West
+2025-01-15,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,175,East
+2025-01-15,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,133,West
+2025-01-15,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,105,South
+2025-01-15,"LED TV 50""",Electronics,VisionTech Co,20,700,500,110,North
+2025-01-15,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,96,East
+2025-01-15,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,153,North
+2025-01-15,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,160,West
+2025-01-15,Bluetooth Speaker,Electronics,SoundMax Ltd,16,90,50,174,South
+2025-01-15,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,151,East
+2025-01-15,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,22,West
+2025-01-16,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,37,West
+2025-01-16,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,159,South
+2025-01-16,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,35,East
+2025-01-16,"LED TV 50""",Electronics,VisionTech Co,20,700,500,197,West
+2025-01-16,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,167,West
+2025-01-16,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,124,East
+2025-01-16,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,42,East
+2025-01-16,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,185,East
+2025-01-16,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,153,East
+2025-01-16,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,24,North
+2025-01-17,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,37,North
+2025-01-17,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,52,North
+2025-01-17,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,120,North
+2025-01-17,"LED TV 50""",Electronics,VisionTech Co,15,700,500,99,West
+2025-01-17,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,104,North
+2025-01-17,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,49,North
+2025-01-17,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,151,North
+2025-01-17,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,184,South
+2025-01-17,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,158,West
+2025-01-17,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,50,North
+2025-01-18,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,39,East
+2025-01-18,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,143,North
+2025-01-18,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,58,West
+2025-01-18,"LED TV 50""",Electronics,VisionTech Co,17,700,500,37,North
+2025-01-18,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,81,South
+2025-01-18,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,117,South
+2025-01-18,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,114,South
+2025-01-18,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,99,South
+2025-01-18,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,121,South
+2025-01-18,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,106,East
+2025-01-19,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,135,East
+2025-01-19,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,101,West
+2025-01-19,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,192,West
+2025-01-19,"LED TV 50""",Electronics,VisionTech Co,20,700,500,180,West
+2025-01-19,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,36,South
+2025-01-19,Microwave Oven,Home Appliances,CookMaster Inc,13,150,100,70,East
+2025-01-19,Desk Lamp,Furniture,LightHouse Ltd,7,40,20,178,North
+2025-01-19,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,154,North
+2025-01-19,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,157,West
+2025-01-19,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,107,South
+2025-01-20,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,188,West
+2025-01-20,Smartphone Z,Electronics,GadgetWorld Inc,11,500,350,64,West
+2025-01-20,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,163,East
+2025-01-20,"LED TV 50""",Electronics,VisionTech Co,2,700,500,167,West
+2025-01-20,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,61,North
+2025-01-20,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,22,West
+2025-01-20,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,172,East
+2025-01-20,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,193,North
+2025-01-20,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,94,South
+2025-01-20,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,157,North
+2025-01-21,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,45,South
+2025-01-21,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,34,East
+2025-01-21,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,122,East
+2025-01-21,"LED TV 50""",Electronics,VisionTech Co,5,700,500,177,West
+2025-01-21,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,112,North
+2025-01-21,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,70,North
+2025-01-21,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,176,North
+2025-01-21,Bluetooth Speaker,Electronics,SoundMax Ltd,5,90,50,162,East
+2025-01-21,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,40,North
+2025-01-21,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,151,East
+2025-01-22,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,182,East
+2025-01-22,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,49,East
+2025-01-22,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,125,West
+2025-01-22,"LED TV 50""",Electronics,VisionTech Co,0,700,500,106,South
+2025-01-22,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,164,South
+2025-01-22,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,62,North
+2025-01-22,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,120,West
+2025-01-22,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,63,East
+2025-01-22,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,107,South
+2025-01-22,Bookshelf,Furniture,WoodWorks Ltd,14,200,140,130,West
+2025-01-23,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,100,East
+2025-01-23,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,94,West
+2025-01-23,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,183,East
+2025-01-23,"LED TV 50""",Electronics,VisionTech Co,0,700,500,103,South
+2025-01-23,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,198,South
+2025-01-23,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,95,North
+2025-01-23,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,96,North
+2025-01-23,Bluetooth Speaker,Electronics,SoundMax Ltd,15,90,50,122,South
+2025-01-23,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,43,South
+2025-01-23,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,90,South
+2025-01-24,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,29,North
+2025-01-24,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,62,West
+2025-01-24,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,117,East
+2025-01-24,"LED TV 50""",Electronics,VisionTech Co,7,700,500,55,West
+2025-01-24,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,173,North
+2025-01-24,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,103,South
+2025-01-24,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,181,North
+2025-01-24,Bluetooth Speaker,Electronics,SoundMax Ltd,12,90,50,133,East
+2025-01-24,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,158,West
+2025-01-24,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,40,West
+2025-01-25,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,165,West
+2025-01-25,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,164,North
+2025-01-25,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,106,North
+2025-01-25,"LED TV 50""",Electronics,VisionTech Co,2,700,500,81,East
+2025-01-25,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,152,North
+2025-01-25,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,139,North
+2025-01-25,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,198,South
+2025-01-25,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,191,East
+2025-01-25,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,186,East
+2025-01-25,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,66,South
+2025-01-26,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,106,East
+2025-01-26,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,124,South
+2025-01-26,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,42,East
+2025-01-26,"LED TV 50""",Electronics,VisionTech Co,2,700,500,72,North
+2025-01-26,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,75,North
+2025-01-26,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,27,South
+2025-01-26,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,134,South
+2025-01-26,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,22,East
+2025-01-26,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,49,South
+2025-01-26,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,29,East
+2025-01-27,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,127,North
+2025-01-27,Smartphone Z,Electronics,GadgetWorld Inc,11,500,350,125,West
+2025-01-27,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,72,West
+2025-01-27,"LED TV 50""",Electronics,VisionTech Co,18,700,500,197,East
+2025-01-27,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,83,North
+2025-01-27,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,92,East
+2025-01-27,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,162,South
+2025-01-27,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,49,North
+2025-01-27,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,116,West
+2025-01-27,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,178,North
+2025-01-28,Laptop Model X,Electronics,TechSuppliers Ltd,6,800,600,46,South
+2025-01-28,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,129,West
+2025-01-28,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,50,North
+2025-01-28,"LED TV 50""",Electronics,VisionTech Co,17,700,500,195,North
+2025-01-28,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,108,East
+2025-01-28,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,70,South
+2025-01-28,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,159,East
+2025-01-28,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,35,South
+2025-01-28,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,188,East
+2025-01-28,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,53,North
+2025-01-29,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,148,South
+2025-01-29,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,108,West
+2025-01-29,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,128,North
+2025-01-29,"LED TV 50""",Electronics,VisionTech Co,8,700,500,170,West
+2025-01-29,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,74,North
+2025-01-29,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,101,North
+2025-01-29,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,156,West
+2025-01-29,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,119,North
+2025-01-29,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,23,North
+2025-01-29,Bookshelf,Furniture,WoodWorks Ltd,13,200,140,69,West
+2025-01-30,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,173,North
+2025-01-30,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,72,North
+2025-01-30,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,176,South
+2025-01-30,"LED TV 50""",Electronics,VisionTech Co,7,700,500,137,East
+2025-01-30,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,175,East
+2025-01-30,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,70,South
+2025-01-30,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,27,East
+2025-01-30,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,64,East
+2025-01-30,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,116,East
+2025-01-30,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,185,North
+2025-01-31,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,27,North
+2025-01-31,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,41,North
+2025-01-31,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,157,West
+2025-01-31,"LED TV 50""",Electronics,VisionTech Co,1,700,500,85,West
+2025-01-31,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,49,East
+2025-01-31,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,43,West
+2025-01-31,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,162,East
+2025-01-31,Bluetooth Speaker,Electronics,SoundMax Ltd,5,90,50,84,South
+2025-01-31,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,184,South
+2025-01-31,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,91,South
+2025-02-01,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,130,West
+2025-02-01,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,65,South
+2025-02-01,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,33,South
+2025-02-01,"LED TV 50""",Electronics,VisionTech Co,7,700,500,81,East
+2025-02-01,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,187,North
+2025-02-01,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,91,West
+2025-02-01,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,161,North
+2025-02-01,Bluetooth Speaker,Electronics,SoundMax Ltd,12,90,50,111,North
+2025-02-01,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,106,West
+2025-02-01,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,30,South
+2025-02-02,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,175,East
+2025-02-02,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,151,East
+2025-02-02,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,173,East
+2025-02-02,"LED TV 50""",Electronics,VisionTech Co,13,700,500,194,East
+2025-02-02,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,85,East
+2025-02-02,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,119,North
+2025-02-02,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,199,North
+2025-02-02,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,192,West
+2025-02-02,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,183,West
+2025-02-02,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,44,South
+2025-02-03,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,43,North
+2025-02-03,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,194,South
+2025-02-03,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,142,West
+2025-02-03,"LED TV 50""",Electronics,VisionTech Co,4,700,500,130,West
+2025-02-03,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,58,West
+2025-02-03,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,31,West
+2025-02-03,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,194,East
+2025-02-03,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,184,North
+2025-02-03,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,32,North
+2025-02-03,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,166,West
+2025-02-04,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,36,East
+2025-02-04,Smartphone Z,Electronics,GadgetWorld Inc,11,500,350,152,South
+2025-02-04,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,63,South
+2025-02-04,"LED TV 50""",Electronics,VisionTech Co,0,700,500,114,South
+2025-02-04,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,147,North
+2025-02-04,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,152,East
+2025-02-04,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,117,West
+2025-02-04,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,20,South
+2025-02-04,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,192,South
+2025-02-04,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,60,South
+2025-02-05,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,183,North
+2025-02-05,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,173,East
+2025-02-05,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,160,West
+2025-02-05,"LED TV 50""",Electronics,VisionTech Co,6,700,500,110,West
+2025-02-05,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,82,West
+2025-02-05,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,40,East
+2025-02-05,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,152,South
+2025-02-05,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,180,East
+2025-02-05,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,150,East
+2025-02-05,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,180,West
+2025-02-06,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,84,South
+2025-02-06,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,26,West
+2025-02-06,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,77,East
+2025-02-06,"LED TV 50""",Electronics,VisionTech Co,2,700,500,160,East
+2025-02-06,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,139,South
+2025-02-06,Microwave Oven,Home Appliances,CookMaster Inc,7,150,100,34,West
+2025-02-06,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,184,North
+2025-02-06,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,41,East
+2025-02-06,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,110,East
+2025-02-06,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,124,North
+2025-02-07,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,23,South
+2025-02-07,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,119,East
+2025-02-07,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,188,South
+2025-02-07,"LED TV 50""",Electronics,VisionTech Co,9,700,500,105,North
+2025-02-07,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,113,North
+2025-02-07,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,139,South
+2025-02-07,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,31,North
+2025-02-07,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,168,North
+2025-02-07,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,198,East
+2025-02-07,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,163,South
+2025-02-08,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,30,South
+2025-02-08,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,199,North
+2025-02-08,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,52,North
+2025-02-08,"LED TV 50""",Electronics,VisionTech Co,13,700,500,177,East
+2025-02-08,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,70,South
+2025-02-08,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,137,West
+2025-02-08,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,109,South
+2025-02-08,Bluetooth Speaker,Electronics,SoundMax Ltd,2,90,50,116,East
+2025-02-08,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,178,West
+2025-02-08,Bookshelf,Furniture,WoodWorks Ltd,14,200,140,176,South
+2025-02-09,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,40,West
+2025-02-09,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,85,East
+2025-02-09,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,108,West
+2025-02-09,"LED TV 50""",Electronics,VisionTech Co,12,700,500,194,South
+2025-02-09,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,158,East
+2025-02-09,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,65,North
+2025-02-09,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,110,West
+2025-02-09,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,126,East
+2025-02-09,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,147,South
+2025-02-09,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,85,East
+2025-02-10,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,37,East
+2025-02-10,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,83,South
+2025-02-10,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,103,North
+2025-02-10,"LED TV 50""",Electronics,VisionTech Co,7,700,500,31,West
+2025-02-10,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,36,West
+2025-02-10,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,74,West
+2025-02-10,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,22,East
+2025-02-10,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,78,West
+2025-02-10,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,105,East
+2025-02-10,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,26,South
+2025-02-11,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,143,West
+2025-02-11,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,52,West
+2025-02-11,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,166,West
+2025-02-11,"LED TV 50""",Electronics,VisionTech Co,13,700,500,171,West
+2025-02-11,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,25,West
+2025-02-11,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,200,North
+2025-02-11,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,199,East
+2025-02-11,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,187,South
+2025-02-11,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,104,South
+2025-02-11,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,40,West
+2025-02-12,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,197,East
+2025-02-12,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,175,South
+2025-02-12,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,200,West
+2025-02-12,"LED TV 50""",Electronics,VisionTech Co,7,700,500,83,North
+2025-02-12,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,196,West
+2025-02-12,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,174,South
+2025-02-12,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,119,South
+2025-02-12,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,179,South
+2025-02-12,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,50,East
+2025-02-12,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,142,South
+2025-02-13,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,55,East
+2025-02-13,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,77,West
+2025-02-13,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,56,North
+2025-02-13,"LED TV 50""",Electronics,VisionTech Co,19,700,500,142,East
+2025-02-13,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,153,North
+2025-02-13,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,62,West
+2025-02-13,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,116,South
+2025-02-13,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,79,South
+2025-02-13,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,117,North
+2025-02-13,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,155,East
+2025-02-14,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,59,West
+2025-02-14,Smartphone Z,Electronics,GadgetWorld Inc,11,500,350,151,North
+2025-02-14,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,181,North
+2025-02-14,"LED TV 50""",Electronics,VisionTech Co,12,700,500,125,North
+2025-02-14,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,145,South
+2025-02-14,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,30,East
+2025-02-14,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,167,South
+2025-02-14,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,183,West
+2025-02-14,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,68,South
+2025-02-14,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,94,South
+2025-02-15,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,122,East
+2025-02-15,Smartphone Z,Electronics,GadgetWorld Inc,19,500,350,137,North
+2025-02-15,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,199,North
+2025-02-15,"LED TV 50""",Electronics,VisionTech Co,2,700,500,98,South
+2025-02-15,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,163,East
+2025-02-15,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,116,South
+2025-02-15,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,27,North
+2025-02-15,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,33,East
+2025-02-15,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,91,East
+2025-02-15,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,150,East
+2025-02-16,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,138,East
+2025-02-16,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,39,West
+2025-02-16,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,42,West
+2025-02-16,"LED TV 50""",Electronics,VisionTech Co,20,700,500,65,South
+2025-02-16,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,110,North
+2025-02-16,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,144,East
+2025-02-16,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,117,South
+2025-02-16,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,130,South
+2025-02-16,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,25,South
+2025-02-16,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,125,South
+2025-02-17,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,20,North
+2025-02-17,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,34,East
+2025-02-17,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,187,North
+2025-02-17,"LED TV 50""",Electronics,VisionTech Co,20,700,500,99,East
+2025-02-17,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,67,South
+2025-02-17,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,30,West
+2025-02-17,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,42,North
+2025-02-17,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,75,West
+2025-02-17,Refrigerator,Home Appliances,CoolTech Ltd,8,900,700,21,West
+2025-02-17,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,65,West
+2025-02-18,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,161,North
+2025-02-18,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,186,South
+2025-02-18,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,164,West
+2025-02-18,"LED TV 50""",Electronics,VisionTech Co,19,700,500,86,North
+2025-02-18,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,122,North
+2025-02-18,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,32,East
+2025-02-18,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,166,West
+2025-02-18,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,63,South
+2025-02-18,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,129,East
+2025-02-18,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,83,East
+2025-02-19,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,166,East
+2025-02-19,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,50,West
+2025-02-19,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,139,South
+2025-02-19,"LED TV 50""",Electronics,VisionTech Co,13,700,500,180,East
+2025-02-19,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,171,West
+2025-02-19,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,146,East
+2025-02-19,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,117,East
+2025-02-19,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,105,South
+2025-02-19,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,180,South
+2025-02-19,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,77,North
+2025-02-20,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,87,North
+2025-02-20,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,197,South
+2025-02-20,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,58,South
+2025-02-20,"LED TV 50""",Electronics,VisionTech Co,15,700,500,136,East
+2025-02-20,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,60,North
+2025-02-20,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,186,West
+2025-02-20,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,179,South
+2025-02-20,Bluetooth Speaker,Electronics,SoundMax Ltd,12,90,50,189,East
+2025-02-20,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,111,South
+2025-02-20,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,46,South
+2025-02-21,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,47,East
+2025-02-21,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,111,West
+2025-02-21,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,41,South
+2025-02-21,"LED TV 50""",Electronics,VisionTech Co,18,700,500,79,West
+2025-02-21,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,55,South
+2025-02-21,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,76,East
+2025-02-21,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,174,North
+2025-02-21,Bluetooth Speaker,Electronics,SoundMax Ltd,5,90,50,177,South
+2025-02-21,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,166,North
+2025-02-21,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,165,North
+2025-02-22,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,164,North
+2025-02-22,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,161,South
+2025-02-22,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,54,West
+2025-02-22,"LED TV 50""",Electronics,VisionTech Co,0,700,500,113,South
+2025-02-22,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,54,East
+2025-02-22,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,182,South
+2025-02-22,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,178,East
+2025-02-22,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,142,West
+2025-02-22,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,120,West
+2025-02-22,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,20,North
+2025-02-23,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,59,West
+2025-02-23,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,46,South
+2025-02-23,Office Chair,Furniture,ComfortFurnish Ltd,9,120,80,83,North
+2025-02-23,"LED TV 50""",Electronics,VisionTech Co,18,700,500,142,West
+2025-02-23,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,152,East
+2025-02-23,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,25,West
+2025-02-23,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,190,South
+2025-02-23,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,175,East
+2025-02-23,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,132,West
+2025-02-23,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,183,South
+2025-02-24,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,97,South
+2025-02-24,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,78,East
+2025-02-24,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,41,North
+2025-02-24,"LED TV 50""",Electronics,VisionTech Co,20,700,500,182,West
+2025-02-24,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,51,North
+2025-02-24,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,40,West
+2025-02-24,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,115,North
+2025-02-24,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,80,West
+2025-02-24,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,61,East
+2025-02-24,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,80,South
+2025-02-25,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,122,West
+2025-02-25,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,121,South
+2025-02-25,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,185,South
+2025-02-25,"LED TV 50""",Electronics,VisionTech Co,20,700,500,197,South
+2025-02-25,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,117,East
+2025-02-25,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,121,South
+2025-02-25,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,50,East
+2025-02-25,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,174,South
+2025-02-25,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,55,East
+2025-02-25,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,164,South
+2025-02-26,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,34,North
+2025-02-26,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,174,West
+2025-02-26,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,175,West
+2025-02-26,"LED TV 50""",Electronics,VisionTech Co,9,700,500,106,North
+2025-02-26,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,195,East
+2025-02-26,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,121,North
+2025-02-26,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,188,East
+2025-02-26,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,113,East
+2025-02-26,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,159,East
+2025-02-26,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,24,East
+2025-02-27,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,140,South
+2025-02-27,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,68,West
+2025-02-27,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,104,South
+2025-02-27,"LED TV 50""",Electronics,VisionTech Co,6,700,500,194,East
+2025-02-27,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,127,South
+2025-02-27,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,177,South
+2025-02-27,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,133,East
+2025-02-27,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,30,East
+2025-02-27,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,93,West
+2025-02-27,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,172,West
+2025-02-28,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,121,West
+2025-02-28,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,200,North
+2025-02-28,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,135,West
+2025-02-28,"LED TV 50""",Electronics,VisionTech Co,9,700,500,84,West
+2025-02-28,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,93,South
+2025-02-28,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,29,West
+2025-02-28,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,83,North
+2025-02-28,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,165,South
+2025-02-28,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,167,South
+2025-02-28,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,78,West
+2025-03-01,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,112,East
+2025-03-01,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,135,East
+2025-03-01,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,98,North
+2025-03-01,"LED TV 50""",Electronics,VisionTech Co,14,700,500,152,East
+2025-03-01,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,190,South
+2025-03-01,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,148,West
+2025-03-01,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,104,West
+2025-03-01,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,60,South
+2025-03-01,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,56,West
+2025-03-01,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,144,North
+2025-03-02,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,72,South
+2025-03-02,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,121,North
+2025-03-02,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,81,East
+2025-03-02,"LED TV 50""",Electronics,VisionTech Co,17,700,500,58,North
+2025-03-02,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,93,South
+2025-03-02,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,111,West
+2025-03-02,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,90,West
+2025-03-02,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,65,West
+2025-03-02,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,87,East
+2025-03-02,Bookshelf,Furniture,WoodWorks Ltd,13,200,140,142,South
+2025-03-03,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,94,North
+2025-03-03,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,168,North
+2025-03-03,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,92,West
+2025-03-03,"LED TV 50""",Electronics,VisionTech Co,14,700,500,65,South
+2025-03-03,Washing Machine,Home Appliances,HomeCare Ltd,7,450,320,100,North
+2025-03-03,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,135,East
+2025-03-03,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,132,North
+2025-03-03,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,28,West
+2025-03-03,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,87,East
+2025-03-03,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,129,South
+2025-03-04,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,200,West
+2025-03-04,Smartphone Z,Electronics,GadgetWorld Inc,19,500,350,43,North
+2025-03-04,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,200,East
+2025-03-04,"LED TV 50""",Electronics,VisionTech Co,19,700,500,128,South
+2025-03-04,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,152,North
+2025-03-04,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,64,West
+2025-03-04,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,32,North
+2025-03-04,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,134,East
+2025-03-04,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,39,South
+2025-03-04,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,83,East
+2025-03-05,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,65,North
+2025-03-05,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,21,West
+2025-03-05,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,32,East
+2025-03-05,"LED TV 50""",Electronics,VisionTech Co,11,700,500,175,South
+2025-03-05,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,198,West
+2025-03-05,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,153,North
+2025-03-05,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,66,West
+2025-03-05,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,119,South
+2025-03-05,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,102,North
+2025-03-05,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,158,South
+2025-03-06,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,153,West
+2025-03-06,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,90,East
+2025-03-06,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,30,East
+2025-03-06,"LED TV 50""",Electronics,VisionTech Co,11,700,500,173,North
+2025-03-06,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,125,East
+2025-03-06,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,89,East
+2025-03-06,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,151,North
+2025-03-06,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,184,North
+2025-03-06,Refrigerator,Home Appliances,CoolTech Ltd,8,900,700,55,East
+2025-03-06,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,150,South
+2025-03-07,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,90,West
+2025-03-07,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,73,South
+2025-03-07,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,77,South
+2025-03-07,"LED TV 50""",Electronics,VisionTech Co,18,700,500,177,South
+2025-03-07,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,114,North
+2025-03-07,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,99,South
+2025-03-07,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,164,West
+2025-03-07,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,102,West
+2025-03-07,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,105,North
+2025-03-07,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,127,South
+2025-03-08,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,64,East
+2025-03-08,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,121,West
+2025-03-08,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,20,North
+2025-03-08,"LED TV 50""",Electronics,VisionTech Co,4,700,500,27,South
+2025-03-08,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,76,West
+2025-03-08,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,149,South
+2025-03-08,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,107,North
+2025-03-08,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,194,North
+2025-03-08,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,123,South
+2025-03-08,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,170,West
+2025-03-09,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,170,South
+2025-03-09,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,105,East
+2025-03-09,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,116,East
+2025-03-09,"LED TV 50""",Electronics,VisionTech Co,16,700,500,124,West
+2025-03-09,Washing Machine,Home Appliances,HomeCare Ltd,10,450,320,95,East
+2025-03-09,Microwave Oven,Home Appliances,CookMaster Inc,7,150,100,37,North
+2025-03-09,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,102,North
+2025-03-09,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,120,South
+2025-03-09,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,174,South
+2025-03-09,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,80,South
+2025-03-10,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,121,East
+2025-03-10,Smartphone Z,Electronics,GadgetWorld Inc,19,500,350,103,East
+2025-03-10,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,47,East
+2025-03-10,"LED TV 50""",Electronics,VisionTech Co,5,700,500,161,West
+2025-03-10,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,27,West
+2025-03-10,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,65,East
+2025-03-10,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,184,West
+2025-03-10,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,63,North
+2025-03-10,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,188,West
+2025-03-10,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,95,North
+2025-03-11,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,196,South
+2025-03-11,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,32,East
+2025-03-11,Office Chair,Furniture,ComfortFurnish Ltd,17,120,80,121,East
+2025-03-11,"LED TV 50""",Electronics,VisionTech Co,15,700,500,184,West
+2025-03-11,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,196,East
+2025-03-11,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,64,South
+2025-03-11,Desk Lamp,Furniture,LightHouse Ltd,7,40,20,68,West
+2025-03-11,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,155,West
+2025-03-11,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,127,South
+2025-03-11,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,55,North
+2025-03-12,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,86,South
+2025-03-12,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,124,South
+2025-03-12,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,131,South
+2025-03-12,"LED TV 50""",Electronics,VisionTech Co,2,700,500,36,East
+2025-03-12,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,91,South
+2025-03-12,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,129,North
+2025-03-12,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,107,South
+2025-03-12,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,93,North
+2025-03-12,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,167,East
+2025-03-12,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,73,North
+2025-03-13,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,87,East
+2025-03-13,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,59,South
+2025-03-13,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,182,South
+2025-03-13,"LED TV 50""",Electronics,VisionTech Co,0,700,500,114,West
+2025-03-13,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,197,South
+2025-03-13,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,82,North
+2025-03-13,Desk Lamp,Furniture,LightHouse Ltd,7,40,20,100,East
+2025-03-13,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,147,North
+2025-03-13,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,153,East
+2025-03-13,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,101,East
+2025-03-14,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,78,West
+2025-03-14,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,143,South
+2025-03-14,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,168,East
+2025-03-14,"LED TV 50""",Electronics,VisionTech Co,8,700,500,99,North
+2025-03-14,Washing Machine,Home Appliances,HomeCare Ltd,16,450,320,90,South
+2025-03-14,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,33,North
+2025-03-14,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,61,West
+2025-03-14,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,32,West
+2025-03-14,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,70,West
+2025-03-14,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,33,East
+2025-03-15,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,112,North
+2025-03-15,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,100,East
+2025-03-15,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,145,East
+2025-03-15,"LED TV 50""",Electronics,VisionTech Co,12,700,500,73,East
+2025-03-15,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,99,West
+2025-03-15,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,58,East
+2025-03-15,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,194,North
+2025-03-15,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,158,North
+2025-03-15,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,42,East
+2025-03-15,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,30,South
+2025-03-16,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,126,East
+2025-03-16,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,197,West
+2025-03-16,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,27,North
+2025-03-16,"LED TV 50""",Electronics,VisionTech Co,14,700,500,153,West
+2025-03-16,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,127,West
+2025-03-16,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,200,North
+2025-03-16,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,115,West
+2025-03-16,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,127,North
+2025-03-16,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,107,South
+2025-03-16,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,154,West
+2025-03-17,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,145,North
+2025-03-17,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,172,North
+2025-03-17,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,168,East
+2025-03-17,"LED TV 50""",Electronics,VisionTech Co,2,700,500,195,East
+2025-03-17,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,154,West
+2025-03-17,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,144,East
+2025-03-17,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,170,South
+2025-03-17,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,190,West
+2025-03-17,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,169,East
+2025-03-17,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,67,West
+2025-03-18,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,200,North
+2025-03-18,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,77,North
+2025-03-18,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,101,North
+2025-03-18,"LED TV 50""",Electronics,VisionTech Co,18,700,500,85,East
+2025-03-18,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,189,West
+2025-03-18,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,39,South
+2025-03-18,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,113,West
+2025-03-18,Bluetooth Speaker,Electronics,SoundMax Ltd,3,90,50,125,East
+2025-03-18,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,193,East
+2025-03-18,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,86,East
+2025-03-19,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,90,South
+2025-03-19,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,130,South
+2025-03-19,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,67,South
+2025-03-19,"LED TV 50""",Electronics,VisionTech Co,5,700,500,160,East
+2025-03-19,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,155,East
+2025-03-19,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,78,East
+2025-03-19,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,75,South
+2025-03-19,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,52,North
+2025-03-19,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,199,West
+2025-03-19,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,82,West
+2025-03-20,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,66,North
+2025-03-20,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,183,East
+2025-03-20,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,124,East
+2025-03-20,"LED TV 50""",Electronics,VisionTech Co,10,700,500,26,South
+2025-03-20,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,163,West
+2025-03-20,Microwave Oven,Home Appliances,CookMaster Inc,14,150,100,64,North
+2025-03-20,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,39,South
+2025-03-20,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,82,West
+2025-03-20,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,200,North
+2025-03-20,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,86,East
+2025-03-21,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,198,East
+2025-03-21,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,70,East
+2025-03-21,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,21,East
+2025-03-21,"LED TV 50""",Electronics,VisionTech Co,2,700,500,134,West
+2025-03-21,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,159,South
+2025-03-21,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,198,South
+2025-03-21,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,73,South
+2025-03-21,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,51,East
+2025-03-21,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,144,East
+2025-03-21,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,25,East
+2025-03-22,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,25,North
+2025-03-22,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,78,North
+2025-03-22,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,115,West
+2025-03-22,"LED TV 50""",Electronics,VisionTech Co,14,700,500,49,West
+2025-03-22,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,120,West
+2025-03-22,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,111,North
+2025-03-22,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,144,East
+2025-03-22,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,92,South
+2025-03-22,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,80,North
+2025-03-22,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,76,South
+2025-03-23,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,22,South
+2025-03-23,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,187,South
+2025-03-23,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,165,East
+2025-03-23,"LED TV 50""",Electronics,VisionTech Co,17,700,500,200,West
+2025-03-23,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,105,North
+2025-03-23,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,161,East
+2025-03-23,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,178,North
+2025-03-23,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,57,West
+2025-03-23,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,80,South
+2025-03-23,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,83,East
+2025-03-24,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,164,East
+2025-03-24,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,82,West
+2025-03-24,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,104,East
+2025-03-24,"LED TV 50""",Electronics,VisionTech Co,8,700,500,25,South
+2025-03-24,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,34,North
+2025-03-24,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,119,South
+2025-03-24,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,107,East
+2025-03-24,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,168,East
+2025-03-24,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,58,North
+2025-03-24,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,137,South
+2025-03-25,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,125,North
+2025-03-25,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,29,North
+2025-03-25,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,51,East
+2025-03-25,"LED TV 50""",Electronics,VisionTech Co,8,700,500,123,North
+2025-03-25,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,147,East
+2025-03-25,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,77,East
+2025-03-25,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,129,West
+2025-03-25,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,149,West
+2025-03-25,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,179,South
+2025-03-25,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,86,East
+2025-03-26,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,124,East
+2025-03-26,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,138,South
+2025-03-26,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,92,West
+2025-03-26,"LED TV 50""",Electronics,VisionTech Co,1,700,500,39,West
+2025-03-26,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,168,West
+2025-03-26,Microwave Oven,Home Appliances,CookMaster Inc,7,150,100,62,South
+2025-03-26,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,128,East
+2025-03-26,Bluetooth Speaker,Electronics,SoundMax Ltd,3,90,50,108,South
+2025-03-26,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,169,East
+2025-03-26,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,64,North
+2025-03-27,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,96,East
+2025-03-27,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,168,West
+2025-03-27,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,196,North
+2025-03-27,"LED TV 50""",Electronics,VisionTech Co,7,700,500,193,North
+2025-03-27,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,34,West
+2025-03-27,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,144,West
+2025-03-27,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,22,North
+2025-03-27,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,163,East
+2025-03-27,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,162,North
+2025-03-27,Bookshelf,Furniture,WoodWorks Ltd,14,200,140,161,North
+2025-03-28,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,30,North
+2025-03-28,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,110,West
+2025-03-28,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,80,West
+2025-03-28,"LED TV 50""",Electronics,VisionTech Co,9,700,500,85,North
+2025-03-28,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,105,West
+2025-03-28,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,108,North
+2025-03-28,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,86,South
+2025-03-28,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,22,East
+2025-03-28,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,86,South
+2025-03-28,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,134,East
+2025-03-29,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,112,West
+2025-03-29,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,179,East
+2025-03-29,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,163,West
+2025-03-29,"LED TV 50""",Electronics,VisionTech Co,9,700,500,58,South
+2025-03-29,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,183,East
+2025-03-29,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,67,North
+2025-03-29,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,28,West
+2025-03-29,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,148,West
+2025-03-29,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,166,South
+2025-03-29,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,37,South
+2025-03-30,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,51,South
+2025-03-30,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,77,South
+2025-03-30,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,162,North
+2025-03-30,"LED TV 50""",Electronics,VisionTech Co,7,700,500,33,North
+2025-03-30,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,95,East
+2025-03-30,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,175,East
+2025-03-30,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,50,West
+2025-03-30,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,171,East
+2025-03-30,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,146,North
+2025-03-30,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,137,East
+2025-03-31,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,188,South
+2025-03-31,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,63,North
+2025-03-31,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,49,South
+2025-03-31,"LED TV 50""",Electronics,VisionTech Co,18,700,500,65,West
+2025-03-31,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,75,West
+2025-03-31,Microwave Oven,Home Appliances,CookMaster Inc,14,150,100,127,West
+2025-03-31,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,115,West
+2025-03-31,Bluetooth Speaker,Electronics,SoundMax Ltd,15,90,50,41,South
+2025-03-31,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,152,North
+2025-03-31,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,197,South
+2025-04-01,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,98,North
+2025-04-01,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,173,North
+2025-04-01,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,66,East
+2025-04-01,"LED TV 50""",Electronics,VisionTech Co,19,700,500,49,West
+2025-04-01,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,185,East
+2025-04-01,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,167,North
+2025-04-01,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,91,South
+2025-04-01,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,35,South
+2025-04-01,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,38,South
+2025-04-01,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,108,North
+2025-04-02,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,23,North
+2025-04-02,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,94,South
+2025-04-02,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,134,East
+2025-04-02,"LED TV 50""",Electronics,VisionTech Co,15,700,500,197,South
+2025-04-02,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,165,South
+2025-04-02,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,96,East
+2025-04-02,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,96,South
+2025-04-02,Bluetooth Speaker,Electronics,SoundMax Ltd,3,90,50,65,North
+2025-04-02,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,73,South
+2025-04-02,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,76,North
+2025-04-03,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,175,West
+2025-04-03,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,168,West
+2025-04-03,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,200,West
+2025-04-03,"LED TV 50""",Electronics,VisionTech Co,1,700,500,57,South
+2025-04-03,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,176,West
+2025-04-03,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,40,North
+2025-04-03,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,145,North
+2025-04-03,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,88,North
+2025-04-03,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,61,North
+2025-04-03,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,91,North
+2025-04-04,Laptop Model X,Electronics,TechSuppliers Ltd,6,800,600,21,East
+2025-04-04,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,125,South
+2025-04-04,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,29,West
+2025-04-04,"LED TV 50""",Electronics,VisionTech Co,7,700,500,27,West
+2025-04-04,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,191,North
+2025-04-04,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,97,East
+2025-04-04,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,81,West
+2025-04-04,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,90,South
+2025-04-04,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,27,West
+2025-04-04,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,75,West
+2025-04-05,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,166,North
+2025-04-05,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,127,North
+2025-04-05,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,59,North
+2025-04-05,"LED TV 50""",Electronics,VisionTech Co,1,700,500,175,North
+2025-04-05,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,100,North
+2025-04-05,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,28,East
+2025-04-05,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,45,West
+2025-04-05,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,129,South
+2025-04-05,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,138,North
+2025-04-05,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,30,West
+2025-04-06,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,75,West
+2025-04-06,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,165,East
+2025-04-06,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,149,South
+2025-04-06,"LED TV 50""",Electronics,VisionTech Co,10,700,500,61,East
+2025-04-06,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,94,East
+2025-04-06,Microwave Oven,Home Appliances,CookMaster Inc,13,150,100,171,North
+2025-04-06,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,135,South
+2025-04-06,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,185,West
+2025-04-06,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,149,East
+2025-04-06,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,34,West
+2025-04-07,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,26,South
+2025-04-07,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,130,North
+2025-04-07,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,127,West
+2025-04-07,"LED TV 50""",Electronics,VisionTech Co,14,700,500,160,East
+2025-04-07,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,193,South
+2025-04-07,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,71,West
+2025-04-07,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,22,North
+2025-04-07,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,29,North
+2025-04-07,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,110,West
+2025-04-07,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,63,South
+2025-04-08,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,182,South
+2025-04-08,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,186,East
+2025-04-08,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,159,East
+2025-04-08,"LED TV 50""",Electronics,VisionTech Co,1,700,500,158,East
+2025-04-08,Washing Machine,Home Appliances,HomeCare Ltd,14,450,320,104,North
+2025-04-08,Microwave Oven,Home Appliances,CookMaster Inc,13,150,100,62,East
+2025-04-08,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,141,North
+2025-04-08,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,146,East
+2025-04-08,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,88,East
+2025-04-08,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,58,West
+2025-04-09,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,28,South
+2025-04-09,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,34,South
+2025-04-09,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,198,South
+2025-04-09,"LED TV 50""",Electronics,VisionTech Co,5,700,500,50,East
+2025-04-09,Washing Machine,Home Appliances,HomeCare Ltd,16,450,320,154,East
+2025-04-09,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,85,East
+2025-04-09,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,152,West
+2025-04-09,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,164,West
+2025-04-09,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,56,West
+2025-04-09,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,177,South
+2025-04-10,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,130,East
+2025-04-10,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,107,North
+2025-04-10,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,105,West
+2025-04-10,"LED TV 50""",Electronics,VisionTech Co,5,700,500,118,South
+2025-04-10,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,42,East
+2025-04-10,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,70,East
+2025-04-10,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,192,East
+2025-04-10,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,197,North
+2025-04-10,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,136,West
+2025-04-10,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,160,North
+2025-04-11,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,129,East
+2025-04-11,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,86,West
+2025-04-11,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,144,South
+2025-04-11,"LED TV 50""",Electronics,VisionTech Co,1,700,500,181,North
+2025-04-11,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,149,North
+2025-04-11,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,53,North
+2025-04-11,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,145,West
+2025-04-11,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,163,North
+2025-04-11,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,133,North
+2025-04-11,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,137,East
+2025-04-12,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,96,West
+2025-04-12,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,132,North
+2025-04-12,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,22,South
+2025-04-12,"LED TV 50""",Electronics,VisionTech Co,9,700,500,32,West
+2025-04-12,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,102,North
+2025-04-12,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,74,South
+2025-04-12,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,25,West
+2025-04-12,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,68,South
+2025-04-12,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,54,West
+2025-04-12,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,140,North
+2025-04-13,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,165,North
+2025-04-13,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,76,West
+2025-04-13,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,45,South
+2025-04-13,"LED TV 50""",Electronics,VisionTech Co,19,700,500,183,West
+2025-04-13,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,176,West
+2025-04-13,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,93,West
+2025-04-13,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,23,South
+2025-04-13,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,169,West
+2025-04-13,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,52,East
+2025-04-13,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,142,West
+2025-04-14,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,25,West
+2025-04-14,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,44,South
+2025-04-14,Office Chair,Furniture,ComfortFurnish Ltd,6,120,80,125,West
+2025-04-14,"LED TV 50""",Electronics,VisionTech Co,7,700,500,147,West
+2025-04-14,Washing Machine,Home Appliances,HomeCare Ltd,10,450,320,168,South
+2025-04-14,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,166,South
+2025-04-14,Desk Lamp,Furniture,LightHouse Ltd,2,40,20,156,North
+2025-04-14,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,36,West
+2025-04-14,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,132,East
+2025-04-14,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,42,West
+2025-04-15,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,163,North
+2025-04-15,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,98,North
+2025-04-15,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,155,East
+2025-04-15,"LED TV 50""",Electronics,VisionTech Co,10,700,500,65,North
+2025-04-15,Washing Machine,Home Appliances,HomeCare Ltd,10,450,320,157,North
+2025-04-15,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,127,South
+2025-04-15,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,192,South
+2025-04-15,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,118,North
+2025-04-15,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,54,South
+2025-04-15,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,148,North
+2025-04-16,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,152,South
+2025-04-16,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,140,South
+2025-04-16,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,29,South
+2025-04-16,"LED TV 50""",Electronics,VisionTech Co,7,700,500,92,East
+2025-04-16,Washing Machine,Home Appliances,HomeCare Ltd,7,450,320,98,East
+2025-04-16,Microwave Oven,Home Appliances,CookMaster Inc,7,150,100,23,North
+2025-04-16,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,193,North
+2025-04-16,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,172,East
+2025-04-16,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,136,West
+2025-04-16,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,60,East
+2025-04-17,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,172,South
+2025-04-17,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,43,South
+2025-04-17,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,157,North
+2025-04-17,"LED TV 50""",Electronics,VisionTech Co,13,700,500,157,North
+2025-04-17,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,125,North
+2025-04-17,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,57,North
+2025-04-17,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,186,East
+2025-04-17,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,193,East
+2025-04-17,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,76,South
+2025-04-17,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,35,South
+2025-04-18,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,79,North
+2025-04-18,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,35,East
+2025-04-18,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,163,North
+2025-04-18,"LED TV 50""",Electronics,VisionTech Co,4,700,500,77,West
+2025-04-18,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,76,North
+2025-04-18,Microwave Oven,Home Appliances,CookMaster Inc,14,150,100,45,East
+2025-04-18,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,81,East
+2025-04-18,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,89,North
+2025-04-18,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,182,East
+2025-04-18,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,120,East
+2025-04-19,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,34,South
+2025-04-19,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,49,West
+2025-04-19,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,30,South
+2025-04-19,"LED TV 50""",Electronics,VisionTech Co,13,700,500,120,East
+2025-04-19,Washing Machine,Home Appliances,HomeCare Ltd,7,450,320,28,North
+2025-04-19,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,133,West
+2025-04-19,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,161,South
+2025-04-19,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,80,East
+2025-04-19,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,135,East
+2025-04-19,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,167,South
+2025-04-20,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,137,East
+2025-04-20,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,135,North
+2025-04-20,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,58,South
+2025-04-20,"LED TV 50""",Electronics,VisionTech Co,9,700,500,52,East
+2025-04-20,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,67,West
+2025-04-20,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,101,South
+2025-04-20,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,180,North
+2025-04-20,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,102,South
+2025-04-20,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,110,North
+2025-04-20,Bookshelf,Furniture,WoodWorks Ltd,4,200,140,169,South
+2025-04-21,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,188,East
+2025-04-21,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,39,East
+2025-04-21,Office Chair,Furniture,ComfortFurnish Ltd,2,120,80,35,East
+2025-04-21,"LED TV 50""",Electronics,VisionTech Co,3,700,500,158,West
+2025-04-21,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,196,West
+2025-04-21,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,104,North
+2025-04-21,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,77,South
+2025-04-21,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,130,North
+2025-04-21,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,49,West
+2025-04-21,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,169,South
+2025-04-22,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,143,South
+2025-04-22,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,183,East
+2025-04-22,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,199,North
+2025-04-22,"LED TV 50""",Electronics,VisionTech Co,11,700,500,34,East
+2025-04-22,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,166,North
+2025-04-22,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,74,West
+2025-04-22,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,24,South
+2025-04-22,Bluetooth Speaker,Electronics,SoundMax Ltd,2,90,50,114,West
+2025-04-22,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,106,North
+2025-04-22,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,175,North
+2025-04-23,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,164,South
+2025-04-23,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,30,East
+2025-04-23,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,162,North
+2025-04-23,"LED TV 50""",Electronics,VisionTech Co,13,700,500,126,West
+2025-04-23,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,127,West
+2025-04-23,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,129,South
+2025-04-23,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,136,West
+2025-04-23,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,82,North
+2025-04-23,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,57,East
+2025-04-23,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,36,North
+2025-04-24,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,148,East
+2025-04-24,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,199,South
+2025-04-24,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,115,West
+2025-04-24,"LED TV 50""",Electronics,VisionTech Co,14,700,500,52,North
+2025-04-24,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,184,West
+2025-04-24,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,175,West
+2025-04-24,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,130,East
+2025-04-24,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,68,East
+2025-04-24,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,132,North
+2025-04-24,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,178,East
+2025-04-25,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,84,South
+2025-04-25,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,125,West
+2025-04-25,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,123,North
+2025-04-25,"LED TV 50""",Electronics,VisionTech Co,12,700,500,102,West
+2025-04-25,Washing Machine,Home Appliances,HomeCare Ltd,16,450,320,55,West
+2025-04-25,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,94,South
+2025-04-25,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,69,West
+2025-04-25,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,64,North
+2025-04-25,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,150,East
+2025-04-25,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,73,North
+2025-04-26,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,52,South
+2025-04-26,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,102,East
+2025-04-26,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,174,South
+2025-04-26,"LED TV 50""",Electronics,VisionTech Co,9,700,500,121,South
+2025-04-26,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,93,South
+2025-04-26,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,167,East
+2025-04-26,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,136,South
+2025-04-26,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,33,East
+2025-04-26,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,46,South
+2025-04-26,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,175,South
+2025-04-27,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,69,South
+2025-04-27,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,84,South
+2025-04-27,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,132,South
+2025-04-27,"LED TV 50""",Electronics,VisionTech Co,2,700,500,61,South
+2025-04-27,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,127,North
+2025-04-27,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,173,South
+2025-04-27,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,24,East
+2025-04-27,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,118,North
+2025-04-27,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,190,East
+2025-04-27,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,157,North
+2025-04-28,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,128,East
+2025-04-28,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,81,North
+2025-04-28,Office Chair,Furniture,ComfortFurnish Ltd,8,120,80,62,West
+2025-04-28,"LED TV 50""",Electronics,VisionTech Co,7,700,500,112,South
+2025-04-28,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,55,South
+2025-04-28,Microwave Oven,Home Appliances,CookMaster Inc,5,150,100,146,North
+2025-04-28,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,174,North
+2025-04-28,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,38,West
+2025-04-28,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,145,East
+2025-04-28,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,86,North
+2025-04-29,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,78,West
+2025-04-29,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,159,East
+2025-04-29,Office Chair,Furniture,ComfortFurnish Ltd,17,120,80,125,North
+2025-04-29,"LED TV 50""",Electronics,VisionTech Co,6,700,500,68,East
+2025-04-29,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,125,East
+2025-04-29,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,199,East
+2025-04-29,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,173,North
+2025-04-29,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,134,West
+2025-04-29,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,36,North
+2025-04-29,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,85,North
+2025-04-30,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,104,South
+2025-04-30,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,158,South
+2025-04-30,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,155,West
+2025-04-30,"LED TV 50""",Electronics,VisionTech Co,19,700,500,154,South
+2025-04-30,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,150,West
+2025-04-30,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,185,West
+2025-04-30,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,141,South
+2025-04-30,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,75,West
+2025-04-30,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,147,West
+2025-04-30,Bookshelf,Furniture,WoodWorks Ltd,11,200,140,39,West
+2025-05-01,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,114,West
+2025-05-01,Smartphone Z,Electronics,GadgetWorld Inc,8,500,350,156,East
+2025-05-01,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,31,West
+2025-05-01,"LED TV 50""",Electronics,VisionTech Co,0,700,500,110,East
+2025-05-01,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,97,North
+2025-05-01,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,121,North
+2025-05-01,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,187,East
+2025-05-01,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,93,South
+2025-05-01,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,154,North
+2025-05-01,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,102,South
+2025-05-02,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,94,East
+2025-05-02,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,53,East
+2025-05-02,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,67,East
+2025-05-02,"LED TV 50""",Electronics,VisionTech Co,9,700,500,34,South
+2025-05-02,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,28,North
+2025-05-02,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,197,North
+2025-05-02,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,21,West
+2025-05-02,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,187,West
+2025-05-02,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,174,East
+2025-05-02,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,60,East
+2025-05-03,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,169,North
+2025-05-03,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,97,North
+2025-05-03,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,67,East
+2025-05-03,"LED TV 50""",Electronics,VisionTech Co,6,700,500,33,South
+2025-05-03,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,82,North
+2025-05-03,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,123,South
+2025-05-03,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,74,East
+2025-05-03,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,99,East
+2025-05-03,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,27,West
+2025-05-03,Bookshelf,Furniture,WoodWorks Ltd,14,200,140,167,North
+2025-05-04,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,100,West
+2025-05-04,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,121,East
+2025-05-04,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,117,South
+2025-05-04,"LED TV 50""",Electronics,VisionTech Co,14,700,500,117,North
+2025-05-04,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,159,North
+2025-05-04,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,162,East
+2025-05-04,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,52,East
+2025-05-04,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,198,West
+2025-05-04,Refrigerator,Home Appliances,CoolTech Ltd,0,900,700,159,East
+2025-05-04,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,143,North
+2025-05-05,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,43,South
+2025-05-05,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,111,North
+2025-05-05,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,41,West
+2025-05-05,"LED TV 50""",Electronics,VisionTech Co,11,700,500,25,North
+2025-05-05,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,169,East
+2025-05-05,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,54,South
+2025-05-05,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,180,North
+2025-05-05,Bluetooth Speaker,Electronics,SoundMax Ltd,16,90,50,141,South
+2025-05-05,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,52,West
+2025-05-05,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,130,West
+2025-05-06,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,86,West
+2025-05-06,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,115,East
+2025-05-06,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,70,South
+2025-05-06,"LED TV 50""",Electronics,VisionTech Co,4,700,500,33,North
+2025-05-06,Washing Machine,Home Appliances,HomeCare Ltd,15,450,320,34,East
+2025-05-06,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,168,North
+2025-05-06,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,57,East
+2025-05-06,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,193,East
+2025-05-06,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,191,North
+2025-05-06,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,146,East
+2025-05-07,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,78,North
+2025-05-07,Smartphone Z,Electronics,GadgetWorld Inc,15,500,350,148,West
+2025-05-07,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,184,West
+2025-05-07,"LED TV 50""",Electronics,VisionTech Co,9,700,500,156,South
+2025-05-07,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,157,North
+2025-05-07,Microwave Oven,Home Appliances,CookMaster Inc,13,150,100,42,East
+2025-05-07,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,150,West
+2025-05-07,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,168,East
+2025-05-07,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,140,East
+2025-05-07,Bookshelf,Furniture,WoodWorks Ltd,13,200,140,151,West
+2025-05-08,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,76,East
+2025-05-08,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,20,North
+2025-05-08,Office Chair,Furniture,ComfortFurnish Ltd,17,120,80,163,South
+2025-05-08,"LED TV 50""",Electronics,VisionTech Co,0,700,500,71,North
+2025-05-08,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,79,North
+2025-05-08,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,61,East
+2025-05-08,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,58,North
+2025-05-08,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,134,East
+2025-05-08,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,139,South
+2025-05-08,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,122,West
+2025-05-09,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,74,South
+2025-05-09,Smartphone Z,Electronics,GadgetWorld Inc,19,500,350,186,West
+2025-05-09,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,51,East
+2025-05-09,"LED TV 50""",Electronics,VisionTech Co,0,700,500,118,South
+2025-05-09,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,95,West
+2025-05-09,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,179,South
+2025-05-09,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,160,North
+2025-05-09,Bluetooth Speaker,Electronics,SoundMax Ltd,12,90,50,71,East
+2025-05-09,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,136,West
+2025-05-09,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,49,South
+2025-05-10,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,52,North
+2025-05-10,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,196,South
+2025-05-10,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,131,West
+2025-05-10,"LED TV 50""",Electronics,VisionTech Co,14,700,500,174,North
+2025-05-10,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,186,East
+2025-05-10,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,177,East
+2025-05-10,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,144,West
+2025-05-10,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,94,South
+2025-05-10,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,198,East
+2025-05-10,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,107,East
+2025-05-11,Laptop Model X,Electronics,TechSuppliers Ltd,19,800,600,145,North
+2025-05-11,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,180,West
+2025-05-11,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,148,North
+2025-05-11,"LED TV 50""",Electronics,VisionTech Co,3,700,500,79,South
+2025-05-11,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,198,South
+2025-05-11,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,186,West
+2025-05-11,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,115,East
+2025-05-11,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,160,West
+2025-05-11,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,82,North
+2025-05-11,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,70,South
+2025-05-12,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,166,North
+2025-05-12,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,170,East
+2025-05-12,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,74,North
+2025-05-12,"LED TV 50""",Electronics,VisionTech Co,9,700,500,40,North
+2025-05-12,Washing Machine,Home Appliances,HomeCare Ltd,9,450,320,164,West
+2025-05-12,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,184,West
+2025-05-12,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,198,West
+2025-05-12,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,106,West
+2025-05-12,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,166,North
+2025-05-12,Bookshelf,Furniture,WoodWorks Ltd,18,200,140,55,East
+2025-05-13,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,140,East
+2025-05-13,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,138,South
+2025-05-13,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,95,South
+2025-05-13,"LED TV 50""",Electronics,VisionTech Co,13,700,500,97,East
+2025-05-13,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,95,East
+2025-05-13,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,186,South
+2025-05-13,Desk Lamp,Furniture,LightHouse Ltd,7,40,20,120,West
+2025-05-13,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,93,East
+2025-05-13,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,90,East
+2025-05-13,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,21,South
+2025-05-14,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,80,North
+2025-05-14,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,102,East
+2025-05-14,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,40,East
+2025-05-14,"LED TV 50""",Electronics,VisionTech Co,11,700,500,41,East
+2025-05-14,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,53,East
+2025-05-14,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,112,West
+2025-05-14,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,48,South
+2025-05-14,Bluetooth Speaker,Electronics,SoundMax Ltd,16,90,50,51,South
+2025-05-14,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,71,West
+2025-05-14,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,44,South
+2025-05-15,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,129,North
+2025-05-15,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,166,East
+2025-05-15,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,57,South
+2025-05-15,"LED TV 50""",Electronics,VisionTech Co,2,700,500,185,East
+2025-05-15,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,57,East
+2025-05-15,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,39,South
+2025-05-15,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,78,East
+2025-05-15,Bluetooth Speaker,Electronics,SoundMax Ltd,15,90,50,98,North
+2025-05-15,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,148,West
+2025-05-15,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,71,West
+2025-05-16,Laptop Model X,Electronics,TechSuppliers Ltd,3,800,600,130,West
+2025-05-16,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,97,South
+2025-05-16,Office Chair,Furniture,ComfortFurnish Ltd,10,120,80,166,West
+2025-05-16,"LED TV 50""",Electronics,VisionTech Co,14,700,500,46,West
+2025-05-16,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,53,South
+2025-05-16,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,157,West
+2025-05-16,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,58,South
+2025-05-16,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,77,West
+2025-05-16,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,107,East
+2025-05-16,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,127,North
+2025-05-17,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,81,South
+2025-05-17,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,181,East
+2025-05-17,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,188,South
+2025-05-17,"LED TV 50""",Electronics,VisionTech Co,11,700,500,85,West
+2025-05-17,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,46,North
+2025-05-17,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,25,South
+2025-05-17,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,52,West
+2025-05-17,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,53,East
+2025-05-17,Refrigerator,Home Appliances,CoolTech Ltd,2,900,700,117,North
+2025-05-17,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,193,West
+2025-05-18,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,39,East
+2025-05-18,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,196,South
+2025-05-18,Office Chair,Furniture,ComfortFurnish Ltd,16,120,80,169,East
+2025-05-18,"LED TV 50""",Electronics,VisionTech Co,8,700,500,198,South
+2025-05-18,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,157,North
+2025-05-18,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,114,South
+2025-05-18,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,53,North
+2025-05-18,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,42,South
+2025-05-18,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,93,East
+2025-05-18,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,23,South
+2025-05-19,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,179,West
+2025-05-19,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,31,North
+2025-05-19,Office Chair,Furniture,ComfortFurnish Ltd,9,120,80,106,North
+2025-05-19,"LED TV 50""",Electronics,VisionTech Co,15,700,500,50,North
+2025-05-19,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,46,South
+2025-05-19,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,69,South
+2025-05-19,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,61,South
+2025-05-19,Bluetooth Speaker,Electronics,SoundMax Ltd,8,90,50,152,West
+2025-05-19,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,123,West
+2025-05-19,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,27,South
+2025-05-20,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,128,East
+2025-05-20,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,154,East
+2025-05-20,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,81,South
+2025-05-20,"LED TV 50""",Electronics,VisionTech Co,2,700,500,152,South
+2025-05-20,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,174,East
+2025-05-20,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,124,East
+2025-05-20,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,103,West
+2025-05-20,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,101,West
+2025-05-20,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,186,South
+2025-05-20,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,180,West
+2025-05-21,Laptop Model X,Electronics,TechSuppliers Ltd,10,800,600,162,North
+2025-05-21,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,63,North
+2025-05-21,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,44,East
+2025-05-21,"LED TV 50""",Electronics,VisionTech Co,13,700,500,171,North
+2025-05-21,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,197,West
+2025-05-21,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,115,North
+2025-05-21,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,79,South
+2025-05-21,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,91,East
+2025-05-21,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,64,East
+2025-05-21,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,41,North
+2025-05-22,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,76,East
+2025-05-22,Smartphone Z,Electronics,GadgetWorld Inc,12,500,350,48,North
+2025-05-22,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,100,South
+2025-05-22,"LED TV 50""",Electronics,VisionTech Co,18,700,500,196,West
+2025-05-22,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,198,West
+2025-05-22,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,85,West
+2025-05-22,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,116,West
+2025-05-22,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,121,East
+2025-05-22,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,25,North
+2025-05-22,Bookshelf,Furniture,WoodWorks Ltd,9,200,140,142,West
+2025-05-23,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,21,West
+2025-05-23,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,106,West
+2025-05-23,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,122,East
+2025-05-23,"LED TV 50""",Electronics,VisionTech Co,15,700,500,54,East
+2025-05-23,Washing Machine,Home Appliances,HomeCare Ltd,16,450,320,170,West
+2025-05-23,Microwave Oven,Home Appliances,CookMaster Inc,4,150,100,43,East
+2025-05-23,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,84,North
+2025-05-23,Bluetooth Speaker,Electronics,SoundMax Ltd,20,90,50,44,East
+2025-05-23,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,31,West
+2025-05-23,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,72,North
+2025-05-24,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,141,West
+2025-05-24,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,106,South
+2025-05-24,Office Chair,Furniture,ComfortFurnish Ltd,17,120,80,56,West
+2025-05-24,"LED TV 50""",Electronics,VisionTech Co,14,700,500,118,South
+2025-05-24,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,68,South
+2025-05-24,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,63,West
+2025-05-24,Desk Lamp,Furniture,LightHouse Ltd,10,40,20,148,North
+2025-05-24,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,92,West
+2025-05-24,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,24,South
+2025-05-24,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,52,South
+2025-05-25,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,185,North
+2025-05-25,Smartphone Z,Electronics,GadgetWorld Inc,7,500,350,29,North
+2025-05-25,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,115,West
+2025-05-25,"LED TV 50""",Electronics,VisionTech Co,13,700,500,88,West
+2025-05-25,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,187,North
+2025-05-25,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,121,South
+2025-05-25,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,124,South
+2025-05-25,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,120,West
+2025-05-25,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,31,West
+2025-05-25,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,81,West
+2025-05-26,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,68,West
+2025-05-26,Smartphone Z,Electronics,GadgetWorld Inc,19,500,350,42,East
+2025-05-26,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,120,East
+2025-05-26,"LED TV 50""",Electronics,VisionTech Co,9,700,500,186,West
+2025-05-26,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,106,South
+2025-05-26,Microwave Oven,Home Appliances,CookMaster Inc,16,150,100,132,South
+2025-05-26,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,28,West
+2025-05-26,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,116,North
+2025-05-26,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,160,South
+2025-05-26,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,193,North
+2025-05-27,Laptop Model X,Electronics,TechSuppliers Ltd,16,800,600,32,North
+2025-05-27,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,110,North
+2025-05-27,Office Chair,Furniture,ComfortFurnish Ltd,3,120,80,139,East
+2025-05-27,"LED TV 50""",Electronics,VisionTech Co,18,700,500,40,East
+2025-05-27,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,197,South
+2025-05-27,Microwave Oven,Home Appliances,CookMaster Inc,0,150,100,129,West
+2025-05-27,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,54,East
+2025-05-27,Bluetooth Speaker,Electronics,SoundMax Ltd,13,90,50,101,West
+2025-05-27,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,58,South
+2025-05-27,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,40,North
+2025-05-28,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,200,North
+2025-05-28,Smartphone Z,Electronics,GadgetWorld Inc,2,500,350,121,South
+2025-05-28,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,114,West
+2025-05-28,"LED TV 50""",Electronics,VisionTech Co,1,700,500,188,South
+2025-05-28,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,190,East
+2025-05-28,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,23,East
+2025-05-28,Desk Lamp,Furniture,LightHouse Ltd,0,40,20,134,West
+2025-05-28,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,178,East
+2025-05-28,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,171,East
+2025-05-28,Bookshelf,Furniture,WoodWorks Ltd,10,200,140,66,West
+2025-05-29,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,165,East
+2025-05-29,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,155,West
+2025-05-29,Office Chair,Furniture,ComfortFurnish Ltd,13,120,80,102,South
+2025-05-29,"LED TV 50""",Electronics,VisionTech Co,4,700,500,78,South
+2025-05-29,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,153,South
+2025-05-29,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,44,South
+2025-05-29,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,135,South
+2025-05-29,Bluetooth Speaker,Electronics,SoundMax Ltd,4,90,50,161,North
+2025-05-29,Refrigerator,Home Appliances,CoolTech Ltd,14,900,700,27,South
+2025-05-29,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,42,North
+2025-05-30,Laptop Model X,Electronics,TechSuppliers Ltd,8,800,600,148,West
+2025-05-30,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,63,South
+2025-05-30,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,29,South
+2025-05-30,"LED TV 50""",Electronics,VisionTech Co,15,700,500,118,West
+2025-05-30,Washing Machine,Home Appliances,HomeCare Ltd,20,450,320,138,West
+2025-05-30,Microwave Oven,Home Appliances,CookMaster Inc,20,150,100,160,North
+2025-05-30,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,40,North
+2025-05-30,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,164,West
+2025-05-30,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,178,South
+2025-05-30,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,136,West
+2025-05-31,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,95,South
+2025-05-31,Smartphone Z,Electronics,GadgetWorld Inc,14,500,350,165,West
+2025-05-31,Office Chair,Furniture,ComfortFurnish Ltd,17,120,80,24,West
+2025-05-31,"LED TV 50""",Electronics,VisionTech Co,6,700,500,65,West
+2025-05-31,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,44,North
+2025-05-31,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,102,North
+2025-05-31,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,57,South
+2025-05-31,Bluetooth Speaker,Electronics,SoundMax Ltd,5,90,50,166,North
+2025-05-31,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,43,South
+2025-05-31,Bookshelf,Furniture,WoodWorks Ltd,14,200,140,142,West
+2025-06-01,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,46,East
+2025-06-01,Smartphone Z,Electronics,GadgetWorld Inc,20,500,350,20,South
+2025-06-01,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,166,East
+2025-06-01,"LED TV 50""",Electronics,VisionTech Co,16,700,500,84,North
+2025-06-01,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,191,North
+2025-06-01,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,173,East
+2025-06-01,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,66,East
+2025-06-01,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,35,West
+2025-06-01,Refrigerator,Home Appliances,CoolTech Ltd,15,900,700,114,West
+2025-06-01,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,47,East
+2025-06-02,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,196,East
+2025-06-02,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,39,South
+2025-06-02,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,195,East
+2025-06-02,"LED TV 50""",Electronics,VisionTech Co,7,700,500,95,East
+2025-06-02,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,41,South
+2025-06-02,Microwave Oven,Home Appliances,CookMaster Inc,1,150,100,43,South
+2025-06-02,Desk Lamp,Furniture,LightHouse Ltd,11,40,20,80,South
+2025-06-02,Bluetooth Speaker,Electronics,SoundMax Ltd,3,90,50,143,East
+2025-06-02,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,56,North
+2025-06-02,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,64,South
+2025-06-03,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,107,North
+2025-06-03,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,144,North
+2025-06-03,Office Chair,Furniture,ComfortFurnish Ltd,1,120,80,98,West
+2025-06-03,"LED TV 50""",Electronics,VisionTech Co,9,700,500,75,East
+2025-06-03,Washing Machine,Home Appliances,HomeCare Ltd,0,450,320,89,East
+2025-06-03,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,68,South
+2025-06-03,Desk Lamp,Furniture,LightHouse Ltd,4,40,20,20,South
+2025-06-03,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,173,South
+2025-06-03,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,182,North
+2025-06-03,Bookshelf,Furniture,WoodWorks Ltd,6,200,140,168,East
+2025-06-04,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,176,East
+2025-06-04,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,55,West
+2025-06-04,Office Chair,Furniture,ComfortFurnish Ltd,18,120,80,76,East
+2025-06-04,"LED TV 50""",Electronics,VisionTech Co,0,700,500,190,South
+2025-06-04,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,68,East
+2025-06-04,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,20,West
+2025-06-04,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,116,South
+2025-06-04,Bluetooth Speaker,Electronics,SoundMax Ltd,18,90,50,33,South
+2025-06-04,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,143,North
+2025-06-04,Bookshelf,Furniture,WoodWorks Ltd,20,200,140,193,East
+2025-06-05,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,196,East
+2025-06-05,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,166,South
+2025-06-05,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,88,South
+2025-06-05,"LED TV 50""",Electronics,VisionTech Co,20,700,500,197,South
+2025-06-05,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,43,South
+2025-06-05,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,92,North
+2025-06-05,Desk Lamp,Furniture,LightHouse Ltd,7,40,20,120,West
+2025-06-05,Bluetooth Speaker,Electronics,SoundMax Ltd,10,90,50,31,West
+2025-06-05,Refrigerator,Home Appliances,CoolTech Ltd,3,900,700,195,South
+2025-06-05,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,46,North
+2025-06-06,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,105,South
+2025-06-06,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,82,South
+2025-06-06,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,111,North
+2025-06-06,"LED TV 50""",Electronics,VisionTech Co,20,700,500,104,North
+2025-06-06,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,84,South
+2025-06-06,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,149,South
+2025-06-06,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,193,West
+2025-06-06,Bluetooth Speaker,Electronics,SoundMax Ltd,3,90,50,163,North
+2025-06-06,Refrigerator,Home Appliances,CoolTech Ltd,10,900,700,114,East
+2025-06-06,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,39,North
+2025-06-07,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,71,North
+2025-06-07,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,170,South
+2025-06-07,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,165,West
+2025-06-07,"LED TV 50""",Electronics,VisionTech Co,3,700,500,139,South
+2025-06-07,Washing Machine,Home Appliances,HomeCare Ltd,7,450,320,77,East
+2025-06-07,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,166,South
+2025-06-07,Desk Lamp,Furniture,LightHouse Ltd,9,40,20,78,East
+2025-06-07,Bluetooth Speaker,Electronics,SoundMax Ltd,7,90,50,81,East
+2025-06-07,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,74,North
+2025-06-07,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,89,South
+2025-06-08,Laptop Model X,Electronics,TechSuppliers Ltd,13,800,600,22,East
+2025-06-08,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,153,South
+2025-06-08,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,61,North
+2025-06-08,"LED TV 50""",Electronics,VisionTech Co,19,700,500,29,West
+2025-06-08,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,88,East
+2025-06-08,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,162,South
+2025-06-08,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,61,South
+2025-06-08,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,172,West
+2025-06-08,Refrigerator,Home Appliances,CoolTech Ltd,7,900,700,20,East
+2025-06-08,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,107,South
+2025-06-09,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,147,North
+2025-06-09,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,82,North
+2025-06-09,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,155,West
+2025-06-09,"LED TV 50""",Electronics,VisionTech Co,14,700,500,83,West
+2025-06-09,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,126,East
+2025-06-09,Microwave Oven,Home Appliances,CookMaster Inc,3,150,100,83,East
+2025-06-09,Desk Lamp,Furniture,LightHouse Ltd,13,40,20,68,West
+2025-06-09,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,64,South
+2025-06-09,Refrigerator,Home Appliances,CoolTech Ltd,12,900,700,140,South
+2025-06-09,Bookshelf,Furniture,WoodWorks Ltd,2,200,140,163,North
+2025-06-10,Laptop Model X,Electronics,TechSuppliers Ltd,14,800,600,165,South
+2025-06-10,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,188,East
+2025-06-10,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,150,East
+2025-06-10,"LED TV 50""",Electronics,VisionTech Co,2,700,500,89,East
+2025-06-10,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,49,East
+2025-06-10,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,161,East
+2025-06-10,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,67,East
+2025-06-10,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,132,West
+2025-06-10,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,119,West
+2025-06-10,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,96,East
+2025-06-11,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,144,North
+2025-06-11,Smartphone Z,Electronics,GadgetWorld Inc,6,500,350,151,North
+2025-06-11,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,94,South
+2025-06-11,"LED TV 50""",Electronics,VisionTech Co,2,700,500,37,North
+2025-06-11,Washing Machine,Home Appliances,HomeCare Ltd,18,450,320,52,North
+2025-06-11,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,188,South
+2025-06-11,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,184,East
+2025-06-11,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,56,North
+2025-06-11,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,140,East
+2025-06-11,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,105,North
+2025-06-12,Laptop Model X,Electronics,TechSuppliers Ltd,12,800,600,110,South
+2025-06-12,Smartphone Z,Electronics,GadgetWorld Inc,0,500,350,129,West
+2025-06-12,Office Chair,Furniture,ComfortFurnish Ltd,4,120,80,95,South
+2025-06-12,"LED TV 50""",Electronics,VisionTech Co,11,700,500,37,East
+2025-06-12,Washing Machine,Home Appliances,HomeCare Ltd,17,450,320,172,East
+2025-06-12,Microwave Oven,Home Appliances,CookMaster Inc,12,150,100,154,West
+2025-06-12,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,165,North
+2025-06-12,Bluetooth Speaker,Electronics,SoundMax Ltd,0,90,50,45,East
+2025-06-12,Refrigerator,Home Appliances,CoolTech Ltd,5,900,700,105,North
+2025-06-12,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,150,North
+2025-06-13,Laptop Model X,Electronics,TechSuppliers Ltd,20,800,600,62,South
+2025-06-13,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,86,South
+2025-06-13,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,91,North
+2025-06-13,"LED TV 50""",Electronics,VisionTech Co,10,700,500,126,South
+2025-06-13,Washing Machine,Home Appliances,HomeCare Ltd,10,450,320,165,South
+2025-06-13,Microwave Oven,Home Appliances,CookMaster Inc,15,150,100,95,East
+2025-06-13,Desk Lamp,Furniture,LightHouse Ltd,1,40,20,31,West
+2025-06-13,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,48,West
+2025-06-13,Refrigerator,Home Appliances,CoolTech Ltd,8,900,700,121,North
+2025-06-13,Bookshelf,Furniture,WoodWorks Ltd,3,200,140,75,West
+2025-06-14,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,106,North
+2025-06-14,Smartphone Z,Electronics,GadgetWorld Inc,3,500,350,37,West
+2025-06-14,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,139,East
+2025-06-14,"LED TV 50""",Electronics,VisionTech Co,15,700,500,194,East
+2025-06-14,Washing Machine,Home Appliances,HomeCare Ltd,4,450,320,126,North
+2025-06-14,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,105,North
+2025-06-14,Desk Lamp,Furniture,LightHouse Ltd,15,40,20,143,North
+2025-06-14,Bluetooth Speaker,Electronics,SoundMax Ltd,15,90,50,38,South
+2025-06-14,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,29,North
+2025-06-14,Bookshelf,Furniture,WoodWorks Ltd,1,200,140,33,South
+2025-06-15,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,100,North
+2025-06-15,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,125,South
+2025-06-15,Office Chair,Furniture,ComfortFurnish Ltd,11,120,80,30,North
+2025-06-15,"LED TV 50""",Electronics,VisionTech Co,17,700,500,199,West
+2025-06-15,Washing Machine,Home Appliances,HomeCare Ltd,19,450,320,138,West
+2025-06-15,Microwave Oven,Home Appliances,CookMaster Inc,19,150,100,24,West
+2025-06-15,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,23,North
+2025-06-15,Bluetooth Speaker,Electronics,SoundMax Ltd,17,90,50,100,North
+2025-06-15,Refrigerator,Home Appliances,CoolTech Ltd,1,900,700,144,West
+2025-06-15,Bookshelf,Furniture,WoodWorks Ltd,5,200,140,78,West
+2025-06-16,Laptop Model X,Electronics,TechSuppliers Ltd,18,800,600,170,South
+2025-06-16,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,123,North
+2025-06-16,Office Chair,Furniture,ComfortFurnish Ltd,20,120,80,141,East
+2025-06-16,"LED TV 50""",Electronics,VisionTech Co,6,700,500,148,East
+2025-06-16,Washing Machine,Home Appliances,HomeCare Ltd,8,450,320,190,East
+2025-06-16,Microwave Oven,Home Appliances,CookMaster Inc,13,150,100,164,South
+2025-06-16,Desk Lamp,Furniture,LightHouse Ltd,14,40,20,196,East
+2025-06-16,Bluetooth Speaker,Electronics,SoundMax Ltd,2,90,50,90,South
+2025-06-16,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,131,West
+2025-06-16,Bookshelf,Furniture,WoodWorks Ltd,0,200,140,153,East
+2025-06-17,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,153,West
+2025-06-17,Smartphone Z,Electronics,GadgetWorld Inc,4,500,350,125,East
+2025-06-17,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,195,North
+2025-06-17,"LED TV 50""",Electronics,VisionTech Co,11,700,500,26,East
+2025-06-17,Washing Machine,Home Appliances,HomeCare Ltd,6,450,320,156,West
+2025-06-17,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,136,West
+2025-06-17,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,137,East
+2025-06-17,Bluetooth Speaker,Electronics,SoundMax Ltd,5,90,50,80,South
+2025-06-17,Refrigerator,Home Appliances,CoolTech Ltd,11,900,700,195,North
+2025-06-17,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,124,South
+2025-06-18,Laptop Model X,Electronics,TechSuppliers Ltd,1,800,600,195,South
+2025-06-18,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,127,South
+2025-06-18,Office Chair,Furniture,ComfortFurnish Ltd,9,120,80,105,South
+2025-06-18,"LED TV 50""",Electronics,VisionTech Co,4,700,500,167,East
+2025-06-18,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,165,North
+2025-06-18,Microwave Oven,Home Appliances,CookMaster Inc,10,150,100,105,North
+2025-06-18,Desk Lamp,Furniture,LightHouse Ltd,6,40,20,77,North
+2025-06-18,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,85,South
+2025-06-18,Refrigerator,Home Appliances,CoolTech Ltd,20,900,700,105,East
+2025-06-18,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,24,North
+2025-06-19,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,53,North
+2025-06-19,Smartphone Z,Electronics,GadgetWorld Inc,13,500,350,140,East
+2025-06-19,Office Chair,Furniture,ComfortFurnish Ltd,0,120,80,74,East
+2025-06-19,"LED TV 50""",Electronics,VisionTech Co,1,700,500,168,North
+2025-06-19,Washing Machine,Home Appliances,HomeCare Ltd,7,450,320,81,South
+2025-06-19,Microwave Oven,Home Appliances,CookMaster Inc,11,150,100,26,North
+2025-06-19,Desk Lamp,Furniture,LightHouse Ltd,8,40,20,170,South
+2025-06-19,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,113,North
+2025-06-19,Refrigerator,Home Appliances,CoolTech Ltd,13,900,700,64,West
+2025-06-19,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,100,East
+2025-06-20,Laptop Model X,Electronics,TechSuppliers Ltd,7,800,600,103,North
+2025-06-20,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,181,North
+2025-06-20,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,192,North
+2025-06-20,"LED TV 50""",Electronics,VisionTech Co,18,700,500,79,West
+2025-06-20,Washing Machine,Home Appliances,HomeCare Ltd,11,450,320,52,North
+2025-06-20,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,124,West
+2025-06-20,Desk Lamp,Furniture,LightHouse Ltd,3,40,20,73,West
+2025-06-20,Bluetooth Speaker,Electronics,SoundMax Ltd,14,90,50,100,North
+2025-06-20,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,58,North
+2025-06-20,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,133,North
+2025-06-21,Laptop Model X,Electronics,TechSuppliers Ltd,5,800,600,134,North
+2025-06-21,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,112,North
+2025-06-21,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,107,West
+2025-06-21,"LED TV 50""",Electronics,VisionTech Co,20,700,500,115,East
+2025-06-21,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,65,South
+2025-06-21,Microwave Oven,Home Appliances,CookMaster Inc,2,150,100,56,North
+2025-06-21,Desk Lamp,Furniture,LightHouse Ltd,20,40,20,79,West
+2025-06-21,Bluetooth Speaker,Electronics,SoundMax Ltd,6,90,50,106,West
+2025-06-21,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,93,West
+2025-06-21,Bookshelf,Furniture,WoodWorks Ltd,7,200,140,186,East
+2025-06-22,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,192,West
+2025-06-22,Smartphone Z,Electronics,GadgetWorld Inc,5,500,350,89,East
+2025-06-22,Office Chair,Furniture,ComfortFurnish Ltd,15,120,80,164,South
+2025-06-22,"LED TV 50""",Electronics,VisionTech Co,11,700,500,120,South
+2025-06-22,Washing Machine,Home Appliances,HomeCare Ltd,13,450,320,79,East
+2025-06-22,Microwave Oven,Home Appliances,CookMaster Inc,14,150,100,124,North
+2025-06-22,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,57,East
+2025-06-22,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,78,West
+2025-06-22,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,156,West
+2025-06-22,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,48,West
+2025-06-23,Laptop Model X,Electronics,TechSuppliers Ltd,9,800,600,89,North
+2025-06-23,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,178,West
+2025-06-23,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,145,South
+2025-06-23,"LED TV 50""",Electronics,VisionTech Co,4,700,500,68,West
+2025-06-23,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,81,West
+2025-06-23,Microwave Oven,Home Appliances,CookMaster Inc,8,150,100,149,North
+2025-06-23,Desk Lamp,Furniture,LightHouse Ltd,16,40,20,36,East
+2025-06-23,Bluetooth Speaker,Electronics,SoundMax Ltd,16,90,50,120,South
+2025-06-23,Refrigerator,Home Appliances,CoolTech Ltd,16,900,700,79,North
+2025-06-23,Bookshelf,Furniture,WoodWorks Ltd,17,200,140,119,North
+2025-06-24,Laptop Model X,Electronics,TechSuppliers Ltd,15,800,600,156,West
+2025-06-24,Smartphone Z,Electronics,GadgetWorld Inc,17,500,350,77,East
+2025-06-24,Office Chair,Furniture,ComfortFurnish Ltd,9,120,80,195,South
+2025-06-24,"LED TV 50""",Electronics,VisionTech Co,6,700,500,56,South
+2025-06-24,Washing Machine,Home Appliances,HomeCare Ltd,2,450,320,196,South
+2025-06-24,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,66,East
+2025-06-24,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,40,West
+2025-06-24,Bluetooth Speaker,Electronics,SoundMax Ltd,2,90,50,48,East
+2025-06-24,Refrigerator,Home Appliances,CoolTech Ltd,19,900,700,41,South
+2025-06-24,Bookshelf,Furniture,WoodWorks Ltd,19,200,140,108,East
+2025-06-25,Laptop Model X,Electronics,TechSuppliers Ltd,2,800,600,147,East
+2025-06-25,Smartphone Z,Electronics,GadgetWorld Inc,18,500,350,153,South
+2025-06-25,Office Chair,Furniture,ComfortFurnish Ltd,14,120,80,95,West
+2025-06-25,"LED TV 50""",Electronics,VisionTech Co,1,700,500,189,South
+2025-06-25,Washing Machine,Home Appliances,HomeCare Ltd,5,450,320,140,South
+2025-06-25,Microwave Oven,Home Appliances,CookMaster Inc,9,150,100,70,East
+2025-06-25,Desk Lamp,Furniture,LightHouse Ltd,12,40,20,50,South
+2025-06-25,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,62,South
+2025-06-25,Refrigerator,Home Appliances,CoolTech Ltd,9,900,700,21,East
+2025-06-25,Bookshelf,Furniture,WoodWorks Ltd,13,200,140,35,East
+2025-06-26,Laptop Model X,Electronics,TechSuppliers Ltd,17,800,600,83,East
+2025-06-26,Smartphone Z,Electronics,GadgetWorld Inc,16,500,350,172,North
+2025-06-26,Office Chair,Furniture,ComfortFurnish Ltd,7,120,80,59,East
+2025-06-26,"LED TV 50""",Electronics,VisionTech Co,5,700,500,89,South
+2025-06-26,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,126,North
+2025-06-26,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,130,West
+2025-06-26,Desk Lamp,Furniture,LightHouse Ltd,17,40,20,149,West
+2025-06-26,Bluetooth Speaker,Electronics,SoundMax Ltd,9,90,50,116,East
+2025-06-26,Refrigerator,Home Appliances,CoolTech Ltd,17,900,700,100,North
+2025-06-26,Bookshelf,Furniture,WoodWorks Ltd,12,200,140,102,North
+2025-06-27,Laptop Model X,Electronics,TechSuppliers Ltd,11,800,600,187,East
+2025-06-27,Smartphone Z,Electronics,GadgetWorld Inc,1,500,350,38,North
+2025-06-27,Office Chair,Furniture,ComfortFurnish Ltd,12,120,80,148,West
+2025-06-27,"LED TV 50""",Electronics,VisionTech Co,20,700,500,193,North
+2025-06-27,Washing Machine,Home Appliances,HomeCare Ltd,12,450,320,75,North
+2025-06-27,Microwave Oven,Home Appliances,CookMaster Inc,6,150,100,142,East
+2025-06-27,Desk Lamp,Furniture,LightHouse Ltd,5,40,20,183,South
+2025-06-27,Bluetooth Speaker,Electronics,SoundMax Ltd,19,90,50,111,West
+2025-06-27,Refrigerator,Home Appliances,CoolTech Ltd,4,900,700,150,South
+2025-06-27,Bookshelf,Furniture,WoodWorks Ltd,16,200,140,165,West
+2025-06-28,Laptop Model X,Electronics,TechSuppliers Ltd,0,800,600,26,East
+2025-06-28,Smartphone Z,Electronics,GadgetWorld Inc,10,500,350,107,West
+2025-06-28,Office Chair,Furniture,ComfortFurnish Ltd,19,120,80,189,South
+2025-06-28,"LED TV 50""",Electronics,VisionTech Co,3,700,500,110,West
+2025-06-28,Washing Machine,Home Appliances,HomeCare Ltd,1,450,320,173,West
+2025-06-28,Microwave Oven,Home Appliances,CookMaster Inc,17,150,100,54,South
+2025-06-28,Desk Lamp,Furniture,LightHouse Ltd,18,40,20,135,South
+2025-06-28,Bluetooth Speaker,Electronics,SoundMax Ltd,11,90,50,132,South
+2025-06-28,Refrigerator,Home Appliances,CoolTech Ltd,18,900,700,78,East
+2025-06-28,Bookshelf,Furniture,WoodWorks Ltd,8,200,140,61,North
+2025-06-29,Laptop Model X,Electronics,TechSuppliers Ltd,4,800,600,25,North
+2025-06-29,Smartphone Z,Electronics,GadgetWorld Inc,9,500,350,124,West
+2025-06-29,Office Chair,Furniture,ComfortFurnish Ltd,5,120,80,173,West
+2025-06-29,"LED TV 50""",Electronics,VisionTech Co,16,700,500,130,South
+2025-06-29,Washing Machine,Home Appliances,HomeCare Ltd,3,450,320,179,North
+2025-06-29,Microwave Oven,Home Appliances,CookMaster Inc,18,150,100,105,North
+2025-06-29,Desk Lamp,Furniture,LightHouse Ltd,19,40,20,152,West
+2025-06-29,Bluetooth Speaker,Electronics,SoundMax Ltd,1,90,50,105,East
+2025-06-29,Refrigerator,Home Appliances,CoolTech Ltd,6,900,700,41,West
+2025-06-29,Bookshelf,Furniture,WoodWorks Ltd,15,200,140,167,North
